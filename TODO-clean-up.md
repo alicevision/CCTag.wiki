@@ -10,7 +10,9 @@
 
 * [ ] use `pragma once` instead of ifdef (they are not consistent)
 
-* [ ] order includes
+* [ ] order includes (clang-format rule)
+
+Questions
 
 * Do we really need ICCTag? What is the purpose? To have a different representation of the cctag in the future?
 
